@@ -4,7 +4,7 @@
   "resource_type": {
     "id": "dataset"
   },
-  "publication_date": "2026-11-29",
+  "publication_date": "2026-11-30",
   "creators": [
     {
       "person_or_org": {
@@ -22,9 +22,8 @@
   "contributors": [
     {
       "person_or_org": {
-        "type": "personal",
-        "family_name": "Fischer",
-        "given_name": "Martina"
+        "type": "organizational",
+        "name": "Fachgebiet MF 4"
       },
       "affiliations": [
         {
@@ -38,41 +37,8 @@
     },
     {
       "person_or_org": {
-        "type": "personal",
-        "family_name": "Bischoff",
-        "given_name": "Kerstin"
-      },
-      "affiliations": [
-        {
-          "name": "Robert Koch-Institut",
-          "id": "01k5qnb77"
-        }
-      ],
-      "role": {
-        "id": "projectleader"
-      }
-    },
-    {
-      "person_or_org": {
-        "type": "personal",
-        "family_name": "Berge",
-        "given_name": "Wera"
-      },
-      "affiliations": [
-        {
-          "name": "Robert Koch-Institut",
-          "id": "01k5qnb77"
-        }
-      ],
-      "role": {
-        "id": "researcher"
-      }
-    },
-    {
-      "person_or_org": {
-        "type": "personal",
-        "family_name": "Esins",
-        "given_name": "Janina"
+        "type": "organizational",
+        "name": "Fachgebiet IT 4"
       },
       "affiliations": [
         {
@@ -86,10 +52,10 @@
     }
   ],
   "publisher": "Zenodo",
-  "version": "2026-11-29",
+  "version": "2026-11-30",
   "dates": [
     {
-      "date": "2026-11-29T14:30:14+01:00",
+      "date": "2026-11-30T14:30:13+01:00",
       "type": {
         "id": "created"
       },
@@ -119,12 +85,6 @@
     }
   ],
   "subjects": [
-    {
-      "subject": "COVID-19"
-    },
-    {
-      "subject": "SARS-CoV-2"
-    },
     {
       "subject": "Beatmung, künstliche"
     },
@@ -160,6 +120,12 @@
     },
     {
       "subject": "Bed Occupancy"
+    },
+    {
+      "subject": "SARS-CoV-2"
+    },
+    {
+      "subject": "COVID-19"
     },
     {
       "subject": "Deutschland"

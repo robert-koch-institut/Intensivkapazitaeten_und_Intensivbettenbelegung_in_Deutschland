@@ -14,16 +14,15 @@ Dokumentation
 <br> 
 
 **Beitragende**   
-Martina Fischer&sup1;, Kerstin Bischoff&sup1;, Wera Berge&sup1;, & Janina Esins&sup2;
+[Fachgebiet MF 4](https://www.rki.de/mf4)&sup1;, & [Fachgebiet IT 4](https://www.rki.de/it4)&sup1;
 
-&emsp;&emsp;&sup1; [Robert Koch-Institut](https://www.rki.de/) | [Fachgebiet MF 4](https://www.rki.de/mf4)  
-&emsp;&emsp;&sup2; [Robert Koch-Institut](https://www.rki.de/) | [Fachgebiet IT 4](https://www.rki.de/it4)
+&emsp;&emsp;&sup1; [Robert Koch-Institut](https://www.rki.de/)
 
 <br> 
 
 **Zitieren**  
 <!-- CITATION_START: {"citation_style": "apa", "markdown_style": "plain"} -->
-Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24652814](https://doi.org/10.5281/zenodo.24652814)
+Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24685540](https://doi.org/10.5281/zenodo.24685540)
 <!-- CITATION_END -->
 
 
