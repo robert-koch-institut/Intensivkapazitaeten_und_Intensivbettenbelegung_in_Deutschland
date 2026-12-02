@@ -7343,3 +7343,6 @@ datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,
 2026-12-01,00,Deutschland,Erwachsene,ERWACHSENE,729,10150,1903,4301,1856,335,89,88,209,5,0,129,61
 2026-12-01,00,Deutschland,Kinder,NICU,137,776,576,121,411,78,12,6,41,0,1,14,6
 2026-12-01,00,Deutschland,Kinder,PICU,106,293,201,103,170,48,11,10,37,1,0,15,8
+2026-12-02,00,Deutschland,Erwachsene,ERWACHSENE,729,10143,1881,4292,1852,335,88,91,206,5,0,129,68
+2026-12-02,00,Deutschland,Kinder,NICU,137,785,574,134,423,78,11,7,41,0,1,14,7
+2026-12-02,00,Deutschland,Kinder,PICU,107,301,197,112,172,47,11,11,38,1,0,15,9
