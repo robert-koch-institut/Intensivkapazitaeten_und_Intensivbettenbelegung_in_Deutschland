@@ -7355,3 +7355,6 @@ datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,
 2026-12-05,00,Deutschland,Erwachsene,ERWACHSENE,718,9637,1866,4089,1799,326,86,93,204,4,0,133,67
 2026-12-05,00,Deutschland,Kinder,NICU,138,777,580,143,441,80,8,7,43,0,1,13,6
 2026-12-05,00,Deutschland,Kinder,PICU,109,291,214,112,179,48,11,13,37,0,0,17,10
+2026-12-06,00,Deutschland,Erwachsene,ERWACHSENE,711,9557,1907,4094,1861,320,90,92,200,4,0,135,67
+2026-12-06,00,Deutschland,Kinder,NICU,138,764,583,143,448,79,8,7,44,0,1,13,6
+2026-12-06,00,Deutschland,Kinder,PICU,108,270,228,110,188,50,9,11,38,0,0,16,7
