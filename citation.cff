@@ -19,7 +19,7 @@ abstract: >-
   die in früheren Versionen dieses Datensatzes veröffentlicht wurden, werden seit
   der Umstellung nicht mehr fortlaufend bereitgestellt. Die archivierten historischen
   Daten stehen weiterhin zur Verfügung.
-date-released: '2026-12-06'
+date-released: '2026-12-07'
 keywords:
   - Beatmung, künstliche
   - Intensivstationen
@@ -46,8 +46,8 @@ keywords:
 message: Cite me!
 url: https://robert-koch-institut.github.io/Intensivkapazitaeten_und_Intensivbettenbelegung_in_Deutschland
 license: CC-BY-4.0
-doi: 10.5281/zenodo.24890733
-version: '2026-12-06'
+doi: 10.5281/zenodo.24937439
+version: '2026-12-07'
 authors:
   - name: Robert Koch-Institut
     email: info@rki.de
