@@ -7379,3 +7379,6 @@ datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,
 2026-12-13,00,Deutschland,Erwachsene,ERWACHSENE,722,10034,1894,4206,1860,317,86,101,209,5,0,146,67
 2026-12-13,00,Deutschland,Kinder,NICU,140,815,572,132,431,76,13,5,46,1,1,15,9
 2026-12-13,00,Deutschland,Kinder,PICU,109,260,225,105,182,53,8,7,41,2,0,13,3
+2026-12-14,00,Deutschland,Erwachsene,ERWACHSENE,722,10029,1887,4204,1841,324,85,98,206,4,0,146,64
+2026-12-14,00,Deutschland,Kinder,NICU,140,819,569,129,429,76,12,6,46,1,1,14,10
+2026-12-14,00,Deutschland,Kinder,PICU,109,253,227,102,186,52,9,7,41,1,0,11,6
