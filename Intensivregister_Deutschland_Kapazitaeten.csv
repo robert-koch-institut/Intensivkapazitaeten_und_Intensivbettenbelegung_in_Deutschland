@@ -7429,4 +7429,7 @@ datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,
 2026-12-29,00,Deutschland,Kinder,PICU,105,265,205,97,158,46,9,10,40,0,0,11,9
 2026-12-30,00,Deutschland,Erwachsene,ERWACHSENE,703,9574,1852,4085,1763,318,78,92,207,7,0,133,53
 2026-12-30,00,Deutschland,Kinder,NICU,136,760,580,132,403,72,15,3,46,0,1,16,7
-2026-12-30,00,Deutschland,Kinder,PICU,106,279,205,97,162,50,9,8,39,0,0,11,7
+2026-12-30,00,Deutschland,Kinder,PICU,106,278,206,97,162,50,9,8,39,0,0,11,7
+2026-12-31,00,Deutschland,Erwachsene,ERWACHSENE,708,9590,1926,4157,1842,334,81,90,194,7,0,136,55
+2026-12-31,00,Deutschland,Kinder,NICU,136,790,553,132,399,73,14,3,46,0,1,16,6
+2026-12-31,00,Deutschland,Kinder,PICU,106,271,209,97,159,53,8,6,39,0,0,10,5
