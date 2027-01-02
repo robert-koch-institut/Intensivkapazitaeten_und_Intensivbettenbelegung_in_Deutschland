@@ -7436,3 +7436,6 @@ datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,
 2027-01-01,00,Deutschland,Erwachsene,ERWACHSENE,711,9607,1975,4147,1869,334,78,92,198,9,0,132,56
 2027-01-01,00,Deutschland,Kinder,NICU,135,768,564,134,398,75,12,3,45,0,1,14,6
 2027-01-01,00,Deutschland,Kinder,PICU,105,269,213,101,161,52,10,5,38,0,0,10,5
+2027-01-02,00,Deutschland,Erwachsene,ERWACHSENE,707,9578,1932,4142,1830,323,88,91,195,9,0,135,61
+2027-01-02,00,Deutschland,Kinder,NICU,135,774,558,135,393,75,14,3,43,1,1,16,8
+2027-01-02,00,Deutschland,Kinder,PICU,106,271,216,101,175,52,11,6,37,0,0,12,6
